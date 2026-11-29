@@ -50,8 +50,6 @@ export const handler: Handler = async (
     exchange_flows[code] = exchange_flow_entry;
   });
 
-  // If you read this, you found an easter egg! 🥚
-  // Please email me at 77717599+slabcache@users.noreply.github.com saying that you found it!
   const final_destination = `${target_url}${is_updated ? `?code=${code}` : '?error=server_error'}`;
   redirect(final_destination);
 };

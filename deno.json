@@ -2,7 +2,7 @@
   "imports": {
     "./": "./",
     "/": "./",
-    "x/http": "https://raw.githubusercontent.com/slabcache/http-server/6e31411/mod.ts",
+    "x/http": "https://raw.githubusercontent.com/slabcache/http-server/7e9b78c68590e81bf1ad9ddd9bcba60cb34c95db/mod.ts",
     "x/jwt": "https://raw.githubusercontent.com/Zaubrik/djwt/09e3de7/mod.ts"
   },
   "tasks": {
